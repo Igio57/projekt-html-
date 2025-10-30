@@ -1,0 +1,221 @@
+/*ogl to wziąem z neta bo nie wiedzialem jak sprawić żeby topbar zajmowal calą górę */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #e7e7e7;
+  color: #333;
+}
+
+.topbar {
+  background-color: #072d4b;
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #00ffff;
+  font-family: "Arial", sans-serif;
+  letter-spacing: 2px;
+  cursor: default;
+}
+
+.topbar nav {
+  margin-left: auto;
+  gap: auto;
+  display: flex;
+  gap: 20px;
+}
+
+.topbar nav a,
+.czat {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.topbar nav a:hover {
+  color: #00ffff;
+}
+
+.content {
+  max-width: 100%;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  cursor: default;
+  color: #072d4b;
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #0800ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #0066cc;
+}
+.button:active {
+  background-color: #788490;
+}
+
+.filters {
+  margin-top: 30px;
+}
+
+.filters h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #072d4b;
+}
+
+.item-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item {
+  background-color: #f7f7f7;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.item:active {
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+}
+.item:hover {
+  scale: 1.02;
+  box-shadow: 0 5px 11px rgba(0, 0, 0, 0.1);
+}
+.item {
+  transition: 1s;
+}
+.czat {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.czattext,
+.konto,
+.ogloszenie,
+.biznes {
+  margin-left: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  margin-right: 25px;
+}
+
+.label1,
+.label2,
+.label3,
+.label4 {
+  margin-top: 10px;
+  align-items: center;
+}
+.cenatxt,
+.label {
+  display: block;
+}
+
+.label1 span,
+.label2 span,
+.label3 span,
+.label4 span,
+.label5 span,
+.label6 span {
+  font-weight: bold;
+  margin-right: 8px;
+}
+.label1 select,
+.label2 select {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.label1 select:hover,
+.label2 select:hover {
+  border-color: #1e16b7;
+}
+.two6player,
+.norco,
+.rose {
+  width: 150px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.spis,
+.opis {
+  margin-top: 15px;
+  display: flex;
+  vertical-align: top;
+}
+.item img,
+.spis,
+.opis {
+  display: inline-block;
+}
+.opis {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  text-align: center;
+}
+.spis {
+  font-size: large;
+  font-weight: 500;
+  align-content: center;
+}
+
+.Stan {
+  background-color: #676b6c;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: 500;
+  width: fit-content;
+}
